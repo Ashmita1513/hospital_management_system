@@ -19,7 +19,7 @@ public class new_patient extends JFrame implements ActionListener{
     JButton b1,b2;
     JLabel date;
     Choice c1;
-    //JLabel b1, b2;
+    //JLabel b1, b2 ;
     new_patient(){
         setSize(850,550);
         setLayout(null);
